@@ -57,7 +57,7 @@ const songFileNames = [
     "10-Millionaire.m4a",
     "10-MERI ZINDAGI HAI TU.mp3",
     "11-Sau Tarah ke.webm",
-    "11-Pal",
+    "11-Pal.mp3",
     "12-Move.m4a",
     "12-Phoolon Ke Rang Se.mp3",
     "13-Paro.m4a",
