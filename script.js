@@ -37,7 +37,7 @@ function formatTitle(fileName) {
 // Song filenames
 const songFileNames = [
     "1-Alibi.m4a",
-    "1-Abhi na Jao Chhod Kar.mp3",
+    "1-Abhi Na Jao Chhod Kar.mp3",
     "2-Blood Water.webm",
     "2-Bahon Mein Chale Aao.mp3",
     "3-Chann.mp3",
